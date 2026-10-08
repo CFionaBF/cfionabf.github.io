@@ -19,7 +19,7 @@ Before Fudan, I received my B.Eng. from Xidian University in 2022.
 
 - **Fudan University**, Ph.D. in Cyberspace Security, Sep 2022 – Present
   * Advisors: Prof. Min Yang, Prof. Yuan Zhang, Prof. Lei Zhang
-- **Johns Hopkins University**, Visiting Ph.D. Student, Oct 2025 – Aug 2026
+- **Johns Hopkins University**, Visiting Ph.D. Student, Oct 2025 – Present
   * Advisor: Prof. Yinzhi Cao
 - **Xidian University**, B.Eng. in Cyberspace Security, Sep 2018 – Jun 2022
 
