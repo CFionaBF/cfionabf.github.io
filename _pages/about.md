@@ -55,7 +55,7 @@ I am a computer security researcher with a focus on **software and systems secur
   </li>
   <li>
     <span class="pub-badge">IEEE S&amp;P '24</span> <strong>Efficient Detection of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.</strong> [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10646692">Paper</a>] [<a href="https://github.com/fdu-sec/JDD">Code</a>] <a href="https://github.com/fdu-sec/JDD"><img src="https://img.shields.io/github/stars/fdu-sec/JDD?style=social" alt="GitHub stars" /></a><br />
-    <strong>Bofei Chen</strong>, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.<br />
+    <strong>Bofei Chen</strong>, Lei Zhang, Xinyou Huang, Yinzhi Cao, Keke Lian, Yuan Zhang, Min Yang.<br />
     In <em>Proceedings of the 45th IEEE Symposium on Security and Privacy</em> (<strong>IEEE S&amp;P</strong>), 2024. <em>(Acceptance rate: 14.9%)</em>
   </li>
   <li>
