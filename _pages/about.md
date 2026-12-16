@@ -60,7 +60,7 @@ Toward long-term **self-evolving vulnerability governance**, I investigate close
     In <em>Proceedings of the 45th IEEE Symposium on Security and Privacy</em> (<strong>IEEE S&amp;P</strong>), 2024. <em>(Acceptance rate: 14.9%)</em>
   </li>
   <li>
-    <span class="pub-badge">Black Hat Asia '25</span> <strong>JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.</strong> [<a href="https://www.blackhat.com/asia-25/briefings/schedule/index.html#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141">Briefing</a>] [<a href="https://i.blackhat.com/Asia-25/Asia-25-JDD-Chen-InDepth-Mining-of-JavaDeserialization-GadgetChains.pdf">Slides</a>] [<a href="https://www.youtube.com/watch?v=HWMjP7uFA1s">Video</a>] [<a href="https://i.blackhat.com/briefings/Black%20Hat%20Briefings%20Submission%20Samples.pdf#page=6">CFP Exemplar</a>]<br />
+    <span class="pub-badge">Black Hat Asia '25</span> <strong>JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.</strong> [<a href="https://i.blackhat.com/Asia-25/Asia-25-JDD-Chen-InDepth-Mining-of-JavaDeserialization-GadgetChains.pdf">Slides</a>] [<a href="https://i.blackhat.com/briefings/Black%20Hat%20Briefings%20Submission%20Samples.pdf#page=6">CFP Exemplar</a>]<br />
     <strong>Bofei Chen</strong>, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.<br />
     <strong>Black Hat Asia</strong>, 2025. <em>(One of the top-scoring submissions; officially selected as a <a href="https://i.blackhat.com/briefings/Black%20Hat%20Briefings%20Submission%20Samples.pdf#page=6"><strong>CFP reference exemplar for Black Hat 2026</strong></a>)</em>
   </li>
@@ -95,7 +95,7 @@ Toward long-term **self-evolving vulnerability governance**, I investigate close
 
 <h3 class="pub-group-title" id="talks-and-briefings">Selected Talks &amp; Industry Briefings</h3>
 
-- **Black Hat Asia 2025 Briefings**: Presented [*JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction*](https://www.blackhat.com/asia-25/briefings/schedule/index.html#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141) ([Slides](https://i.blackhat.com/Asia-25/Asia-25-JDD-Chen-InDepth-Mining-of-JavaDeserialization-GadgetChains.pdf), [Video](https://www.youtube.com/watch?v=HWMjP7uFA1s)); ranked among the **top-scoring submissions** and officially selected by the Black Hat Review Board as a [**Call-for-Papers (CFP) reference exemplar for Black Hat 2026**](https://i.blackhat.com/briefings/Black%20Hat%20Briefings%20Submission%20Samples.pdf#page=6).
+- **Black Hat Asia 2025 Briefings**: Presented [*JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction*](https://i.blackhat.com/Asia-25/Asia-25-JDD-Chen-InDepth-Mining-of-JavaDeserialization-GadgetChains.pdf); ranked among the **top-scoring submissions** and officially selected by the Black Hat Review Board as a [**Call-for-Papers (CFP) reference exemplar for Black Hat 2026**](https://i.blackhat.com/briefings/Black%20Hat%20Briefings%20Submission%20Samples.pdf#page=6).
 
 <h3 class="pub-group-title" id="zero-day-vulnerabilities">Selected Zero-day Vulnerabilities</h3>
 
