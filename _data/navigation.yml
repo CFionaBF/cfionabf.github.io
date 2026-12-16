@@ -1,13 +1,15 @@
 main:
-  - title: "Homepage"
-    url: /
-  - title: "About Me"
+  - title: "About"
     url: /#about-me
+  - title: "News"
+    url: /#news
   - title: "Publications"
     url: /#publications
+  - title: "Impact"
+    url: /#real-world-impact
   - title: "Vulnerabilities"
     url: /#zero-day-vulnerabilities
-  - title: "Honors and Awards"
+  - title: "Honors"
     url: /#honors-and-awards
-  - title: "Services"
+  - title: "Teaching & Service"
     url: /#academic-services

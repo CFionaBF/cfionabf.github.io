@@ -7,92 +7,145 @@ redirect_from:
   - /about.html
 ---
 
-## 👩🏻‍🎓 About Me
+## 👩🏻‍🎓 About Me {#about-me}
 
-I am a Ph.D. candidate at the College of Computer Science and Artificial Intelligence, Fudan University, advised by Prof. Min Yang, Prof. Yuan Zhang and Prof. Lei Zhang. I was also a visiting Ph.D. student at Johns Hopkins University, advised by Prof. Yinzhi Cao.
+I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at **Fudan University**, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. From October 2025 to August 2026, I was a visiting Ph.D. student in the Whiting School of Engineering at **Johns Hopkins University**, advised by Prof. Yinzhi Cao. Prior to Fudan, I received my B.Eng. in Cyberspace Security *(Elite Program)* from **Xidian University** in 2022.
 
-My research is on vulnerability governance for open-source software, covering the full lifecycle: **discovery, exploitation and verification, and patching**. Methodologically, I combine static/dynamic program analysis with large language models — program analysis enumerates and prunes the candidate search space, the model performs semantic reasoning and code synthesis within that constrained space, and every result is confirmed by real execution.
+My research focuses on **automated vulnerability detection and exploitation in complex, evolving software systems**. By synergizing static and dynamic program analysis with constrained large language models, I build techniques that automatically extract security-relevant semantics, search and compose multi-step program behaviors into end-to-end attack chains, and synthesize execution-verified exploit payloads. Across widely deployed open-source infrastructure and enterprise software, my systems have uncovered **200+ zero-day vulnerabilities** and **80+ CVEs** (including multiple critical CVSS 9.8–10.0 flaws).
 
-Before Fudan, I received my B.Eng. from Xidian University in 2022.
+Toward long-term **self-evolving vulnerability governance**, I investigate closed-loop frameworks that distill validated knowledge from vulnerability discovery, exploit verification, and patch porting into reusable semantic specifications that continually strengthen downstream analysis. I also study emerging attack surfaces in **AI agent systems**, targeting security risks across agent planning, tool invocation, and host execution boundaries.
 
-## 🎓 Education
+## 🔥 News {#news}
 
-- **Fudan University**, Ph.D. in Cyberspace Security, Sep 2022 – Present
+<ul class="news-list">
+  <li><span class="news-date">[2026]</span> Awarded the <strong>National Scholarship</strong> <em>(top graduate honor)</em> at Fudan University.</li>
+  <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection (<strong>OmniSpecter</strong>) was accepted to <strong>IEEE S&amp;P 2027</strong> <em>(acceptance rate: 15.8%)</em>.</li>
+  <li><span class="news-date">[2026]</span> Our paper on patch-guided Java API security rule extraction (<strong>VulGenie</strong>) was accepted to <strong>USENIX Security 2026</strong> <em>(software security track: 10.9%)</em>.</li>
+  <li><span class="news-date">[2026]</span> <strong>JDD</strong> was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>, following its top-scoring briefing at <strong>Black Hat Asia 2025</strong>.</li>
+  <li><span class="news-date">[2025]</span> Two papers (<strong>LLMPort</strong> and <strong>LLMTaint</strong>) were accepted to <strong>IEEE/ACM ASE 2025</strong>.</li>
+</ul>
+
+## 🎓 Education {#education}
+
+- **Fudan University**, Ph.D. in Cyberspace Security, *College of Computer Science and Artificial Intelligence*, Sep 2022 – Jun 2027 *(Expected)*
   * Advisors: Prof. Min Yang, Prof. Yuan Zhang, Prof. Lei Zhang
-- **Johns Hopkins University**, Visiting Ph.D. Student, Oct 2025 – Present
+- **Johns Hopkins University**, Visiting Ph.D. Student in Cyberspace Security, *Whiting School of Engineering*, Oct 2025 – Aug 2026
   * Advisor: Prof. Yinzhi Cao
-- **Xidian University**, B.Eng. in Cyberspace Security, Sep 2018 – Jun 2022
+- **Xidian University**, B.Eng. in Cyberspace Security *(Elite Program)*, *School of Cyber Engineering*, Sep 2018 – Jun 2022
 
-## 🔍 Research Interests
+## 🔍 Research Interests {#research-interests}
 
-- Vulnerability Detection and Exploitation
-- LLM for Security
-- Software Supply Chain Security
-- Program Analysis
+- Software and System Security
+- Automated Vulnerability Detection and Exploitation
+- AI-Assisted Program Analysis
+- Software Supply Chain and AI Agent Security
 
-## 📄 Publications
+## 📄 Publications {#publications}
 
-1. **Speak Your Dialect: Detecting Java Object Injection Gadget Chains in Third-party (De)serialization Frameworks.**  
- **Bofei Chen**, Lei Zhang, Haoran Zhao, Min Yang, Yinzhi Cao.  
-To appear in the Proceedings of the IEEE Symposium on Security and Privacy (**IEEE S&P**), 2027. *(Acceptance rate: 15.8%)*
+<h3 class="pub-group-title" id="refereed-papers">Refereed Conference &amp; Briefing Papers</h3>
 
-2. **Patch-Guided Vulnerability Detection: Extracting Java API Security Rules via Attack-Defense Cross-Analysis.**  
- **Bofei Chen**, Shuang Liao, Lei Zhang, Chibin Zhang, Mathias Payer, Yuan Zhang.  
-In Proceedings of the 35th **USENIX Security Symposium**, 2026. *(Acceptance rate: 14.0%)*
+<ol class="pub-list">
+  <li>
+    <span class="pub-badge">IEEE S&amp;P '27</span> <strong>Speak Your Dialect: Detecting Java Object Injection Gadget Chains in Third-Party (De)serialization Frameworks.</strong><br />
+    <strong>Bofei Chen</strong>, Lei Zhang, Haoran Zhao, Jiarun Dai, Min Yang, Yinzhi Cao.<br />
+    To appear in <em>Proceedings of the IEEE Symposium on Security and Privacy</em> (<strong>IEEE S&amp;P</strong>), 2027. <em>(Acceptance rate: 15.8%)</em>
+  </li>
+  <li>
+    <span class="pub-badge">USENIX Security '26</span> <strong>Patch-Guided Vulnerability Detection: Extracting Java API Security Rules via Attack-Defense Cross-Analysis.</strong><br />
+    <strong>Bofei Chen</strong>, Shuang Liao, Lei Zhang, Chibin Zhang, Mathias Payer, Yuan Zhang.<br />
+    In <em>Proceedings of the 35th USENIX Security Symposium</em> (<strong>USENIX Security</strong>), 2026. <em>(Acceptance rate: 14.0%; <a href="https://docs.google.com/document/d/e/2PACX-1vSnHpeTFReelMZ124SzmgObXrHDN_B-UgxhOaE2RKfnfHn_qWuobI7kPg4TKBMhhZy_qxYtggCo7vjK/pub#h.8ikyncjiiqxm">software security track</a>: 10.9%)</em>
+  </li>
+  <li>
+    <span class="pub-badge">IEEE S&amp;P '24</span> <strong>Efficient Detection of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.</strong> [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10646692">Paper</a>] [<a href="https://github.com/fdu-sec/JDD">Code</a>] <a href="https://github.com/fdu-sec/JDD"><img src="https://img.shields.io/github/stars/fdu-sec/JDD?style=social" alt="GitHub stars" /></a><br />
+    <strong>Bofei Chen</strong>, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.<br />
+    In <em>Proceedings of the 45th IEEE Symposium on Security and Privacy</em> (<strong>IEEE S&amp;P</strong>), 2024. <em>(Acceptance rate: 14.9%)</em>
+  </li>
+  <li>
+    <span class="pub-badge">Black Hat Asia '25</span> <strong>JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.</strong> [<a href="https://blackhat.com/asia-25/briefings/schedule/#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141">Briefing</a>]<br />
+    <strong>Bofei Chen</strong>, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.<br />
+    <strong>Black Hat Asia</strong>, 2025. <em>(One of the top-scoring submissions; officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>)</em>
+  </li>
+  <li>
+    <span class="pub-badge">IEEE/ACM ASE '25</span> <strong>LLMPort: Cross-file Patch Porting via Task Decomposition and Self-correction.</strong> [<a href="https://yuanxzhang.github.io/paper/LLMPort-ase25.pdf">Paper</a>]<br />
+    <strong>Bofei Chen</strong>, Lei Zhang, Peng Deng, Nan Wang, Haoyu Xu, Mingda Guo, Yuan Zhang, Min Yang.<br />
+    In <em>Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering</em> (<strong>ASE</strong>), 2025.
+  </li>
+  <li>
+    <span class="pub-badge">IEEE/ACM ASE '25</span> <strong>Exploring Static Taint Analysis in LLMs: A Dynamic Benchmarking Framework for Measurement and Enhancement.</strong> [<a href="https://yuanxzhang.github.io/paper/LLMTaint-ase25.pdf">Paper</a>]<br />
+    Haoran Zhao, Lei Zhang, Keke Lian, Fute Sun, <strong>Bofei Chen</strong>, Yongheng Liu, Zhiyu Wu, Yuan Zhang, Min Yang.<br />
+    In <em>Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering</em> (<strong>ASE</strong>), 2025.
+  </li>
+</ol>
 
-3. **Efficient Detection of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.** [[Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646692)] [[Code](https://github.com/fdu-sec/JDD)] [![GitHub stars](https://img.shields.io/github/stars/fdu-sec/JDD?style=social)](https://github.com/fdu-sec/JDD)  
- **Bofei Chen**, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.  
-In Proceedings of the 45th IEEE Symposium on Security and Privacy (**IEEE S&P**), 2024. *(Acceptance rate: 14.9%)*
+<h3 class="pub-group-title" id="preprints-and-submissions">Preprints &amp; Manuscripts Under Review</h3>
 
-4. **JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction.** [[Briefing](https://blackhat.com/asia-25/briefings/schedule/#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141)]  
- **Bofei Chen**, Lei Zhang, Xinyou Huang, Yinzhi Cao, Yuan Zhang, Min Yang.  
-**Black Hat Asia**, 2025. *(Top-scoring submission; officially selected as a reference example for Black Hat 2026)*
+<ol class="pub-list" start="7">
+  <li>
+    <span class="pub-badge pub-badge--sub">Under Review</span> <strong>Automatic Exploitation of Sandboxed Interpreter Injection Vulnerabilities via Attacker Capability Chaining.</strong><br />
+    <strong>Bofei Chen</strong>, Zhengyu Liu, Yinzhi Cao, et al.<br />
+    <em>IEEE S&amp;P, 2027 (under review)</em>
+  </li>
+  <li>
+    <span class="pub-badge pub-badge--sub">Minor Revision</span> <strong>FCRAWL: Frontend-Logic-Guided Exploration of Client-Side-Rendered Web Applications.</strong><br />
+    Ziao Li, Jiarun Dai, Yuhan Chen, Zining Li, Youkun Shi, <strong>Bofei Chen</strong>, et al.<br />
+    <em>NDSS (minor revision)</em>
+  </li>
+  <li>
+    <span class="pub-badge pub-badge--sub">arXiv '26</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
+    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
+    <em>arXiv:2606.14295; ICLR (under review)</em>
+  </li>
+  <li>
+    <span class="pub-badge pub-badge--sub">Under Review</span> <strong>PoCForge: An LLM-Assisted Text-to-PoC Generation Framework for N-Day Vulnerabilities.</strong><br />
+    Mingda Guo, Lei Zhang, Shuang Liao, <strong>Bofei Chen</strong>, et al.<br />
+    <em>IEEE TIFS (under review)</em>
+  </li>
+</ol>
 
-5. **LLMPort: Cross-file Patch Porting via Task Decomposition and Self-correction.** [[Paper](https://yuanxzhang.github.io/paper/LLMPort-ase25.pdf)]  
- **Bofei Chen**, Lei Zhang, Peng Deng, Nan Wang, Haoyu Xu, Mingda Guo, Yuan Zhang, Min Yang.  
-In Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering (**ASE**), 2025.
+## 🌍 Real-World Impact {#real-world-impact}
 
-6. **Exploring Static Taint Analysis in LLMs: A Dynamic Benchmarking Framework for Measurement and Enhancement.** [[Paper](https://yuanxzhang.github.io/paper/LLMTaint-ase25.pdf)]  
-Haoran Zhao, Lei Zhang, Keke Lian, Fute Sun, **Bofei Chen**, Yongheng Liu, Zhiyu Wu, Yuan Zhang, Min Yang.  
-In Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering (**ASE**), 2025.
+- **Black Hat Recognition & Open-Source Adoption ([JDD](https://github.com/fdu-sec/JDD), 210+ GitHub Stars)**: Ranked among the **top-scoring submissions at Black Hat Asia 2025** and officially selected by the Black Hat Review Board as a **Call-for-Papers (CFP) reference exemplar for Black Hat 2026**.
+- **Apache MINA Critical RCE & Government Advisory ([CVE-2024-52046](https://github.com/advisories/GHSA-76h9-2vwh-w278), <span class="cvss-crit">CVSS 10.0</span>)**: Uncovered 7 exploitable gadget chains in **Apache MINA** *(the 2nd most popular network application framework on Maven)*, prompting an urgent upstream patch and a **statewide cybersecurity advisory from the California Cybersecurity Integration Center (Cal-CSIC)**.
+- **Apache Dubbo Blocklist-Bypass RCE ([CVE-2023-29234](https://github.com/advisories/GHSA-6x49-w35h-wqrj), <span class="cvss-crit">CVSS 9.8</span>)**: Discovered previously unknown deserialization chains in **Apache Dubbo** *(a top-5 Apache project with 41K+ GitHub stars)*; in confirming and patching the flaw, Dubbo maintainers noted that manually identifying all possible gadget chains is *"almost impossible"*, motivating systematic automated analysis.
+- **Red Hat / jBPM Enterprise Workflow Bypass (CVE-2025-14238, High Impact)**: Uncovered **52 exploitable XStream gadget chains** bypassing the default security blacklist in **jBPM** *(an upstream business-process engine widely deployed across Red Hat enterprise and government environments)*, confirmed as high-impact and patched upstream.
 
-7. **AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.** [[Paper](https://arxiv.org/pdf/2606.14295)]  
-Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, **Bofei Chen**, et al.  
-**arXiv** preprint, 2026.
+## 🛡️ Selected Zero-day Vulnerabilities {#zero-day-vulnerabilities}
 
-## 🛡️ Zero-day Vulnerabilities
+Across widely deployed open-source infrastructure (1K+ GitHub stars) and commercial enterprise software maintained by the Apache Software Foundation, Red Hat, Spring, Ant Group, and Weibo, my systems have uncovered **200+ confirmed zero-day vulnerabilities** and **80+ CVEs**:
 
-I have discovered over 100 zero-day vulnerabilities in widely deployed open-source projects (1K+ GitHub stars) and in commercial products maintained by organizations including the Apache Software Foundation, Red Hat, Spring, Ant Group and Weibo. A selected list:
-
-| CVE | Project | Type |
+| CVE | Project | Impact & Severity |
 | --- | --- | --- |
-| [CVE-2024-52046](https://github.com/advisories/GHSA-76h9-2vwh-w278) | [Apache MINA](https://mvnrepository.com/artifact/org.apache.mina/mina-core) (Rank 2 in Network App Frameworks on Maven) | RCE; CVSS 10.0 |
-| [CVE-2023-29234](https://github.com/advisories/GHSA-6x49-w35h-wqrj) | [Apache Dubbo](https://github.com/apache/dubbo) | RCE; CVSS 9.8 |
-| CVE-2025-14238 | [jBPM (Red Hat)](https://github.com/kiegroup/jbpm) | RCE; upstream of Red Hat products; acknowledged as high risk |
-| [CVE-2024-7885](https://github.com/advisories/GHSA-9623-mqmm-5rcf) | [Undertow (Red Hat)](https://github.com/undertow-io/undertow) | Information Leak; CVSS 7.5 |
+| [CVE-2024-52046](https://github.com/advisories/GHSA-76h9-2vwh-w278) | [Apache MINA](https://mvnrepository.com/artifact/org.apache.mina/mina-core) *(Rank 2 in Network App Frameworks on Maven)* | RCE · <span class="cvss-crit">CVSS 10.0</span> |
+| [CVE-2023-29234](https://github.com/advisories/GHSA-6x49-w35h-wqrj) | [Apache Dubbo](https://github.com/apache/dubbo) | RCE · <span class="cvss-crit">CVSS 9.8</span> |
+| CVE-2025-14238 | [jBPM (Red Hat)](https://github.com/kiegroup/jbpm) | RCE · Upstream of Red Hat products *(acknowledged as high risk)* |
+| [CVE-2026-40967](https://spring.io/security/cve-2026-40967) | [Spring AI](https://github.com/spring-projects/spring-ai) | Expression Injection · **CVSS 8.6** |
+| [CVE-2026-41856](https://spring.io/security/cve-2026-41856/) | [Spring for GraphQL](https://github.com/spring-projects/spring-graphql) | Authorization Bypass · **CVSS 7.5** |
+| [CVE-2024-7885](https://github.com/advisories/GHSA-9623-mqmm-5rcf) | [Undertow (Red Hat)](https://github.com/undertow-io/undertow) | Information Leak · **CVSS 7.5** |
 | CVE-2026-57611 | [Apache Commons JEXL](https://github.com/apache/commons-jexl), [Apache Hive](https://github.com/apache/hive) | RCE |
-| [CVE-2026-41856](https://spring.io/security/cve-2026-41856/) | [Spring for GraphQL](https://github.com/spring-projects/spring-graphql) | Authorization Bypass; CVSS 7.5 |
-| [CVE-2026-40967](https://spring.io/security/cve-2026-40967) | [Spring AI](https://github.com/spring-projects/spring-ai) | Expression Injection; CVSS 8.6 |
 | [CVE-2024-46983](https://github.com/advisories/GHSA-c459-2m73-67hj) | [SOFABolt (Ant Group)](https://github.com/sofastack/sofa-bolt) | RCE |
 | [CVE-2023-41331](https://github.com/sofastack/sofa-rpc/security/advisories/GHSA-chv2-7hxj-2j86), [CVE-2024-23636](https://github.com/advisories/GHSA-7q8p-9953-pxvr) | [SOFARPC (Ant Group)](https://github.com/sofastack/sofa-rpc) | RCE |
 
-## 🏅 Honors and Awards
+## 🏅 Honors and Awards {#honors-and-awards}
 
-- 2025: First-Class Academic Scholarship for Doctoral Students, Fudan University
-- 2024: Outstanding Doctoral Candidate Scholarship, Fudan University
-- 2023 & 2024: Academic Scholarship for Doctoral Students, Fudan University
-- 2023: National First Prize, 2nd "Huawei Cup" China Graduate Cybersecurity Innovation Competition (Challenge Track)
-- 2022: Outstanding Graduate of Shaanxi Province (ranked 1st at the School of Cyber Engineering, Xidian University)
-- 2022: 4th "Gratitude to Modern Chinese Scientists" Scholarship
-- 2021: National Scholarship
-- 2020: National First Prize, 14th National College Information Security Contest
-- 2019: Provincial First Prize, National College Mathematics Competition
+- **2025–2026**: **Black Hat Recognition** — *JDD* ranked among top-scoring briefings at **Black Hat Asia 2025** and officially selected as a **CFP reference exemplar for Black Hat 2026**
+- **2026**: **National Scholarship** *(top graduate honor)*, Fudan University
+- **2025**: First-Class Academic Scholarship for Doctoral Students, Fudan University
+- **2024**: Outstanding Doctoral Candidate Scholarship, Fudan University
+- **2023**: National First Prize, "Huawei Cup" China Graduate Cybersecurity Innovation Competition *(Challenge Track)*
+- **2023 & 2024**: Academic Scholarship for Doctoral Students, Fudan University
+- **2022**: Outstanding Graduate of Shaanxi Province *(**ranked 1st in both academic GPA and overall evaluation**, School of Cyber Engineering, Xidian University)*
+- **2022**: 4th "Gratitude to Modern Chinese Scientists" Scholarship *(RMB 20,000)*
+- **2021**: National Scholarship, Xidian University
+- **2020**: National First Prize, 14th National College Information Security Contest
+- **2019**: Provincial First Prize, National College Mathematics Competition
 
-## 🎤 Academic Services
+## 🎤 Teaching, Mentoring, and Academic Service {#academic-services}
 
-- **Reviewer**: ACM TOPS 2024
-- **Shadow Reviewer**: ACM CCS 2024, IEEE S&P 2023
+- **Teaching Assistant**: *Cybersecurity Attack and Defense* (Undergraduate Course, 40 students), Fudan University
+- **Research Mentoring**: Mentored junior graduate students on vulnerability detection and patch porting projects published at *USENIX Security* and *IEEE/ACM ASE*
+- **Journal Reviewer**: *ACM Transactions on Privacy and Security (TOPS)*, 2024, 2026
+- **External / Sub-Reviewer**: *ACM CCS* 2024, *IEEE S&P* 2023
 
-## 🎋 Misc
+## 🎋 Misc {#misc}
 
 I play the Chinese bamboo flute and was a member of the Xidian University Folk Music Ensemble during my undergraduate years. I also enjoy Chinese folk dance.

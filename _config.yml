@@ -4,7 +4,7 @@ site_theme               : "default"
 title                    : "Bofei Chen's Homepage"
 title_separator          : "-"
 name                     : &name "Bofei Chen"
-description              : &description "This is Bofei Chen's Homepage"
+description              : &description "Bofei Chen — Ph.D. Candidate in Cyberspace Security at Fudan University. Research in Software and System Security, Program Analysis, and AI."
 url                      : https://cfionabf.github.io
 baseurl                  : ""
 repository               : "CFionaBF/cfionabf.github.io"

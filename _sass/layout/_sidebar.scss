@@ -155,10 +155,14 @@
 
   img {
     max-width: 175px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 50%;
 
     @include breakpoint($large) {
-      padding: 5px;
+      width: 175px;
+      height: 175px;
+      padding: 4px;
       border: 1px solid var(--global-border-color);
     }
   }

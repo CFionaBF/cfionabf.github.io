@@ -37,3 +37,117 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+/* ==========================================================================
+   Custom Academic Homepage Polish (CV Navy #16365C + Dark Mode Support)
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin-bottom: 0 !important;
+}
+
+.page__content h2[id],
+.page__content h3[id] {
+  scroll-margin-top: 88px;
+}
+
+.page__content h2:first-of-type {
+  margin-top: 0.25em;
+}
+
+.page__content h3.pub-group-title {
+  margin-top: 1.15em;
+  margin-bottom: 0.55em;
+  font-size: 1.05em;
+  color: #16365c;
+}
+
+html[data-theme="dark"] .page__content h3.pub-group-title {
+  color: #93c5fd;
+}
+
+.pub-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  margin-right: 6px;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #ffffff;
+  background-color: #16365c;
+  border: 1px solid #16365c;
+  border-radius: 3px;
+  vertical-align: 1px;
+  letter-spacing: 0.01em;
+}
+
+.pub-badge--sub {
+  color: #16365c;
+  background-color: #f0f4f8;
+  border-color: #b8c7d9;
+}
+
+html[data-theme="dark"] .pub-badge {
+  color: #0f172a;
+  background-color: #93c5fd;
+  border-color: #93c5fd;
+}
+
+html[data-theme="dark"] .pub-badge--sub {
+  color: #bfdbfe;
+  background-color: rgba(147, 197, 253, 0.12);
+  border-color: rgba(147, 197, 253, 0.4);
+}
+
+.page__content ol.pub-list > li {
+  margin-bottom: 0.85em;
+  line-height: 1.55;
+}
+
+.page__content a img[alt="GitHub stars"] {
+  vertical-align: middle;
+  margin-left: 2px;
+  box-shadow: none !important;
+}
+
+.news-list {
+  margin-bottom: 1.1em;
+}
+
+.news-list li {
+  margin-bottom: 0.38em;
+  line-height: 1.5;
+}
+
+.news-date {
+  display: inline-block;
+  min-width: 3.4em;
+  font-weight: 700;
+  color: #16365c;
+  font-variant-numeric: tabular-nums;
+}
+
+html[data-theme="dark"] .news-date {
+  color: #93c5fd;
+}
+
+.cvss-crit {
+  display: inline-block;
+  padding: 0 6px;
+  font-size: 0.86em;
+  font-weight: 600;
+  color: #991b1b;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 3px;
+}
+
+html[data-theme="dark"] .cvss-crit {
+  color: #fecaca;
+  background-color: rgba(239, 68, 68, 0.16);
+  border-color: rgba(248, 113, 113, 0.4);
+}
