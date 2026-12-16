@@ -111,17 +111,17 @@ Across widely deployed open-source infrastructure (1K+ GitHub stars) and commerc
 
 ## 🏅 Honors and Awards {#honors-and-awards}
 
-- **2025–2026**: **Black Hat Recognition** — *JDD* ranked among top-scoring briefings at **Black Hat Asia 2025** and officially selected as a **CFP reference exemplar for Black Hat 2026**
-- **2026**: **National Scholarship** *(top graduate honor)*, Fudan University
-- **2025**: First-Class Academic Scholarship for Doctoral Students, Fudan University
-- **2024**: Outstanding Doctoral Candidate Scholarship, Fudan University
-- **2023**: National First Prize, "Huawei Cup" China Graduate Cybersecurity Innovation Competition *(Challenge Track)*
-- **2023 & 2024**: Academic Scholarship for Doctoral Students, Fudan University
-- **2022**: Outstanding Graduate of Shaanxi Province *(**ranked 1st in both academic GPA and overall evaluation**, School of Cyber Engineering, Xidian University)*
-- **2022**: 4th "Gratitude to Modern Chinese Scientists" Scholarship *(RMB 20,000)*
-- **2021**: National Scholarship, Xidian University
-- **2020**: National First Prize, 14th National College Information Security Contest
-- **2019**: Provincial First Prize, National College Mathematics Competition
+- **Black Hat Recognition**: *JDD* ranked among top-scoring briefings at **Black Hat Asia 2025** and officially selected as a **CFP reference exemplar for Black Hat 2026**
+- **National Scholarship** *(top graduate honor)*, Fudan University, 2026
+- **First-Class Academic Scholarship for Doctoral Students**, Fudan University, 2025
+- **Outstanding Doctoral Candidate Scholarship**, Fudan University, 2024
+- **National First Prize**, "Huawei Cup" China Graduate Cybersecurity Innovation Competition *(Challenge Track)*, 2023
+- **Academic Scholarship for Doctoral Students**, Fudan University, 2023 & 2024
+- **Outstanding Graduate of Shaanxi Province** *(**ranked 1st in both academic GPA and overall evaluation**, School of Cyber Engineering, Xidian University)*, 2022
+- **4th "Gratitude to Modern Chinese Scientists" Scholarship** *(RMB 20,000)*, 2022
+- **National Scholarship**, Xidian University, 2021
+- **National First Prize**, 14th National College Information Security Contest, 2020
+- **Provincial First Prize**, National College Mathematics Competition, 2019
 
 ## 🎤 Academic Service {#academic-services}
 
