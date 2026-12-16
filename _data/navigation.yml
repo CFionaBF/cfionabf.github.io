@@ -7,8 +7,6 @@ main:
     url: /#publications
   - title: "Impact"
     url: /#real-world-impact
-  - title: "Vulnerabilities"
-    url: /#zero-day-vulnerabilities
   - title: "Honors"
     url: /#honors-and-awards
   - title: "Service"
