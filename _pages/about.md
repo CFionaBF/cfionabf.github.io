@@ -95,7 +95,7 @@ Toward long-term **self-evolving vulnerability governance**, I investigate close
 ## 🌍 Real-World Impact {#real-world-impact}
 
 - **Black Hat Recognition & Open-Source Adoption ([JDD](https://github.com/fdu-sec/JDD), 210+ GitHub Stars)**: Ranked among the **top-scoring submissions at Black Hat Asia 2025** and officially selected by the Black Hat Review Board as a **Call-for-Papers (CFP) reference exemplar for Black Hat 2026**.
-- **Apache MINA Critical RCE & Government Advisory ([CVE-2024-52046](https://github.com/advisories/GHSA-76h9-2vwh-w278), <span class="cvss-crit">CVSS 10.0</span>)**: Uncovered 7 exploitable gadget chains in **Apache MINA** *(the 2nd most popular network application framework on Maven)*, prompting an urgent upstream patch and a **statewide cybersecurity advisory from the California Cybersecurity Integration Center (Cal-CSIC)**.
+- **Apache MINA Critical RCE & Government Advisory ([CVE-2024-52046](https://www.cve.org/CVERecord?id=CVE-2024-52046), <span class="cvss-crit">CVSS 10.0</span>)**: Uncovered 7 exploitable gadget chains in **Apache MINA** *(the 2nd most popular network application framework on Maven)*, prompting an urgent upstream patch and a **statewide cybersecurity advisory from the California Cybersecurity Integration Center (Cal-CSIC)**.
 - **Apache Dubbo Blocklist-Bypass RCE ([CVE-2023-29234](https://github.com/advisories/GHSA-6x49-w35h-wqrj), <span class="cvss-crit">CVSS 9.8</span>)**: Discovered previously unknown deserialization chains in **Apache Dubbo** *(a top-5 Apache project with 41K+ GitHub stars)*; in confirming and patching the flaw, Dubbo maintainers noted that manually identifying all possible gadget chains is *"almost impossible"*, motivating systematic automated analysis.
 - **Red Hat / jBPM Enterprise Workflow Bypass (CVE-2025-14238, High Impact)**: Uncovered **52 exploitable XStream gadget chains** bypassing the default security blacklist in **jBPM** *(an upstream business-process engine widely deployed across Red Hat enterprise and government environments)*, confirmed as high-impact and patched upstream.
 
@@ -105,7 +105,7 @@ Across widely deployed open-source infrastructure (1K+ GitHub stars) and commerc
 
 | CVE | Project | Impact & Severity |
 | --- | --- | --- |
-| [CVE-2024-52046](https://github.com/advisories/GHSA-76h9-2vwh-w278) | [Apache MINA](https://mvnrepository.com/artifact/org.apache.mina/mina-core) *(Rank 2 in Network App Frameworks on Maven)* | RCE · <span class="cvss-crit">CVSS 10.0</span> |
+| [CVE-2024-52046](https://www.cve.org/CVERecord?id=CVE-2024-52046) | [Apache MINA](https://mvnrepository.com/artifact/org.apache.mina/mina-core) *(Rank 2 in Network App Frameworks on Maven)* | RCE · <span class="cvss-crit">CVSS 10.0</span> |
 | [CVE-2023-29234](https://github.com/advisories/GHSA-6x49-w35h-wqrj) | [Apache Dubbo](https://github.com/apache/dubbo) | RCE · <span class="cvss-crit">CVSS 9.8</span> |
 | CVE-2025-14238 | [jBPM (Red Hat)](https://github.com/kiegroup/jbpm) | RCE · Upstream of Red Hat products *(acknowledged as high risk)* |
 | [CVE-2026-40967](https://spring.io/security/cve-2026-40967) | [Spring AI](https://github.com/spring-projects/spring-ai) | Expression Injection · **CVSS 8.6** |
