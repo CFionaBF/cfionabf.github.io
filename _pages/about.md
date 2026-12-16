@@ -9,11 +9,9 @@ redirect_from:
 
 ## 👩🏻‍🎓 About Me {#about-me}
 
-I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at **Fudan University**, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. From October 2025 to August 2026, I was a visiting Ph.D. student in the Whiting School of Engineering at **Johns Hopkins University**, advised by Prof. Yinzhi Cao. Prior to Fudan, I received my B.Eng. in Cyberspace Security *(Elite Program)* from **Xidian University** in 2022.
+I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at Fudan University, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. Previously, I was a visiting Ph.D. student at Johns Hopkins University working with Prof. Yinzhi Cao, and received my B.Eng. from Xidian University.
 
-My research focuses on **automated vulnerability detection and exploitation in complex, evolving software systems**. By synergizing static and dynamic program analysis with constrained large language models, I build techniques that automatically extract security-relevant semantics, search and compose multi-step program behaviors into end-to-end attack chains, and synthesize execution-verified exploit payloads. Across widely deployed open-source infrastructure and enterprise software, my systems have uncovered **200+ zero-day vulnerabilities** and **80+ CVEs** (including multiple critical CVSS 9.8–10.0 flaws).
-
-Toward long-term **self-evolving vulnerability governance**, I investigate closed-loop frameworks that distill validated knowledge from vulnerability discovery, exploit verification, and patch porting into reusable semantic specifications that continually strengthen downstream analysis. I also study emerging attack surfaces in **AI agent systems**, targeting security risks across agent planning, tool invocation, and host execution boundaries.
+My research lies at the intersection of software and system security, program analysis, and artificial intelligence. By combining program analysis with constrained large language models, I develop automated techniques to discover vulnerabilities with runnable proof-of-concept evidence, extract reusable security rules from patches, and port fixes across evolving software versions. Beyond traditional software stacks, I also study emerging attack surfaces and runtime isolation in AI-agent-integrated systems. Together, these tools have uncovered more than 200 confirmed zero-day vulnerabilities and 80+ CVEs across widely deployed open-source and enterprise software.
 
 ## 🔥 News {#news}
 
