@@ -11,7 +11,11 @@ redirect_from:
 
 I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at Fudan University, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. Previously, I was a visiting Ph.D. student at Johns Hopkins University working with Prof. Yinzhi Cao, and received my B.Eng. from Xidian University.
 
-My research lies at the intersection of software and system security, program analysis, and artificial intelligence. By combining program analysis with constrained large language models, I develop automated techniques to discover vulnerabilities with runnable proof-of-concept evidence, extract reusable security rules from patches, and port fixes across evolving software versions. Beyond traditional software stacks, I also study emerging attack surfaces and runtime isolation in AI-agent-integrated systems. Together, these tools have uncovered more than 200 confirmed zero-day vulnerabilities and 80+ CVEs across widely deployed open-source and enterprise software.
+I am a computer security researcher focusing on software and systems security. I combine program analysis with large language models (LLMs) to automate vulnerability discovery, exploitability verification, and remediation in complex software systems, uncovering **200+ confirmed zero-day vulnerabilities** and **80+ CVEs** across widely deployed open-source infrastructure and enterprise software. My research progresses along three connected directions:
+
+- **Web Code-Reuse Attacks:** Determining when untrusted inputs can chain existing application and framework code into working exploits, advancing from scalable fragment-based gadget search (*JDD*, IEEE S&P '24; Black Hat Asia '25) to automatically inferring executable semantics across third-party frameworks (*OmniSpecter*, IEEE S&P '27).
+- **Learning from Security Patches:** Whereas implementations show how a program behaves, developers' patches reveal *how it should behave*, allowing us to connect code edits to protected operations to infer reusable API security rules (*VulGenie*, USENIX Security '26) and port dependency-complete fixes across versions (*LLMPort*, IEEE/ACM ASE '25).
+- **AI-Integrated Software & Agent Security:** Evaluating where LLMs and autonomous agents succeed or fail on program reasoning and cyber tasks (*LLMCapLens*, IEEE/ACM ASE '25; *AgentCyberRange*), guiding web exploration with frontend program logic (*FCRAWL*, NDSS '27 minor revision), and keeping AI agents within user-granted authority as software evolves.
 
 ## 🔥 News {#news}
 
@@ -32,10 +36,10 @@ My research lies at the intersection of software and system security, program an
 
 ## 🔍 Research Interests {#research-interests}
 
-- Software and System Security
-- Automated Vulnerability Detection and Exploitation
-- AI-Assisted Program Analysis
-- Software Supply Chain and AI Agent Security
+- Web Code-Reuse Attacks
+- Automated Vulnerability Detection, Exploitation, and Patching
+- Program Analysis and LLMs for Security
+- Security of AI-Integrated Applications
 
 ## 📄 Publications {#publications}
 
