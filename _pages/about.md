@@ -93,9 +93,9 @@ Toward long-term **self-evolving vulnerability governance**, I investigate close
 
 ## 🌍 Real-World Impact {#real-world-impact}
 
-<h3 class="pub-group-title" id="community-recognition">Black Hat Recognition &amp; Open-Source Adoption</h3>
+<h3 class="pub-group-title" id="talks-and-briefings">Selected Talks &amp; Industry Briefings</h3>
 
-- **[JDD](https://github.com/fdu-sec/JDD) (210+ GitHub Stars)**: Ranked among the **top-scoring submissions at [Black Hat Asia 2025](https://blackhat.com/asia-25/briefings/schedule/#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141)** and officially selected by the Black Hat Review Board as a **Call-for-Papers (CFP) reference exemplar for Black Hat 2026**.
+- **Black Hat Asia 2025 Briefings**: Presented [*JDD: In-depth Mining of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction*](https://blackhat.com/asia-25/briefings/schedule/#jdd-in-depth-mining-of-java-deserialization-gadget-chains-via-bottom-up-gadget-search-and-dataflow-aided-payload-construction-44141); ranked among the **top-scoring submissions** and officially selected by the Black Hat Review Board as a **Call-for-Papers (CFP) reference exemplar for Black Hat 2026**.
 
 <h3 class="pub-group-title" id="zero-day-vulnerabilities">Selected Zero-day Vulnerabilities</h3>
 
