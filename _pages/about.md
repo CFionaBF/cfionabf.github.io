@@ -9,21 +9,20 @@ redirect_from:
 
 ## 👩🏻‍🎓 About Me {#about-me}
 
-I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at Fudan University, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. Previously, I was a visiting Ph.D. student at Johns Hopkins University working with Prof. Yinzhi Cao, and received my B.Eng. from Xidian University.
+I am a Ph.D. candidate in the College of Computer Science and Artificial Intelligence at **Fudan University**, advised by Prof. Min Yang, Prof. Yuan Zhang, and Prof. Lei Zhang. Previously, I was a visiting Ph.D. student at **Johns Hopkins University** working with Prof. Yinzhi Cao, and received my B.Eng. in Cyberspace Security *(Elite Program)* from **Xidian University**.
 
-I am a computer security researcher focusing on software and systems security. I combine program analysis with large language models (LLMs) to automate vulnerability discovery, exploitability verification, and remediation in complex software systems, uncovering **200+ confirmed zero-day vulnerabilities** and **80+ CVEs** across widely deployed open-source infrastructure and enterprise software. My research progresses along three connected directions:
+I am a computer security researcher with a focus on **software and systems security**. I develop techniques that combine program analysis with large language models (LLMs) to automatically discover vulnerabilities in complex software systems and verify their exploitability, and I study how to learn from developers' security patches to infer reusable security specifications and port repairs across versions. Across widely deployed open-source infrastructure and commercial software, my research has uncovered **200+ confirmed zero-day vulnerabilities** and **80+ CVEs**. Looking ahead, I aim to study how to keep security rules and repairs up to date as software evolves and how applications can keep AI agents within user-granted authority.
 
-- **Web Code-Reuse Attacks:** Determining when untrusted inputs can chain existing application and framework code into working exploits, advancing from scalable fragment-based gadget search (*JDD*, IEEE S&P '24; Black Hat Asia '25) to automatically inferring executable semantics across third-party frameworks (*OmniSpecter*, IEEE S&P '27).
-- **Learning from Security Patches:** Whereas implementations show how a program behaves, developers' patches reveal *how it should behave*, allowing us to connect code edits to protected operations to infer reusable API security rules (*VulGenie*, USENIX Security '26) and port dependency-complete fixes across versions (*LLMPort*, IEEE/ACM ASE '25).
-- **AI-Integrated Software & Agent Security:** Evaluating where LLMs and autonomous agents succeed or fail on program reasoning and cyber tasks (*LLMCapLens*, IEEE/ACM ASE '25; *AgentCyberRange*), guiding web exploration with frontend program logic (*FCRAWL*, NDSS '27 minor revision), and keeping AI agents within user-granted authority as software evolves.
+📢 **I am on the 2026–2027 academic job market.** Please feel free to reach out at [bfchen22@m.fudan.edu.cn](mailto:bfchen22@m.fudan.edu.cn).
 
 ## 🔥 News {#news}
 
 <ul class="news-list">
   <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection (<strong>OmniSpecter</strong>) was accepted to <strong>IEEE S&amp;P 2027</strong> <em>(acceptance rate: 15.8%)</em>.</li>
   <li><span class="news-date">[2026]</span> Our paper on patch-guided Java API security rule extraction (<strong>VulGenie</strong>) was accepted to <strong>USENIX Security 2026</strong> <em>(software security track: 10.9%)</em>.</li>
-  <li><span class="news-date">[2026]</span> <strong>JDD</strong> was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>, following its top-scoring briefing at <strong>Black Hat Asia 2025</strong>.</li>
+  <li><span class="news-date">[2025]</span> <strong>JDD</strong> was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>, following its top-scoring briefing at <strong>Black Hat Asia 2025</strong>.</li>
   <li><span class="news-date">[2025]</span> Two papers (<strong>LLMPort</strong> and <strong>LLMCapLens</strong>) were accepted to <strong>IEEE/ACM ASE 2025</strong>.</li>
+  <li><span class="news-date">[2024]</span> Our paper on Java deserialization gadget-chain detection (<strong>JDD</strong>) was accepted to <strong>IEEE S&amp;P 2024</strong> <em>(acceptance rate: 14.9%)</em>.</li>
 </ul>
 
 ## 🎓 Education {#education}
@@ -36,7 +35,7 @@ I am a computer security researcher focusing on software and systems security. I
 
 ## 🔍 Research Interests {#research-interests}
 
-- Web Code-Reuse Attacks
+- Software and Systems Security
 - Automated Vulnerability Detection, Exploitation, and Patching
 - Program Analysis and LLMs for Security
 - Security of AI-Integrated Applications
