@@ -33,10 +33,9 @@ I am a computer security researcher with a focus on **software and systems secur
 
 ## 🔍 Research Interests {#research-interests}
 
-- Software and Systems Security
-- Automated Vulnerability Detection, Exploitation, and Patching
-- Program Analysis and LLMs for Security
-- Security of AI-Integrated Applications
+- Vulnerability Detection, Exploitation, and Patching
+- Program Analysis and LLMs
+- AI Agent Security
 
 ## 📄 Publications {#publications}
 
