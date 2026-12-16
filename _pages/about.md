@@ -81,24 +81,14 @@ Toward long-term **self-evolving vulnerability governance**, I investigate close
 
 <ol class="pub-list" start="7">
   <li>
-    <span class="pub-badge pub-badge--sub">Under Review</span> <strong>Automatic Exploitation of Sandboxed Interpreter Injection Vulnerabilities via Attacker Capability Chaining.</strong><br />
-    <strong>Bofei Chen</strong>, Zhengyu Liu, Yinzhi Cao, et al.<br />
-    <em>IEEE S&amp;P, 2027 (under review)</em>
-  </li>
-  <li>
-    <span class="pub-badge pub-badge--sub">Minor Revision</span> <strong>FCRAWL: Frontend-Logic-Guided Exploration of Client-Side-Rendered Web Applications.</strong><br />
+    <span class="pub-badge pub-badge--sub">NDSS '27 (Minor Revision)</span> <strong>FCRAWL: Frontend-Logic-Guided Exploration of Client-Side-Rendered Web Applications.</strong><br />
     Ziao Li, Jiarun Dai, Yuhan Chen, Zining Li, Youkun Shi, <strong>Bofei Chen</strong>, et al.<br />
-    <em>NDSS (minor revision)</em>
+    <em>Under minor revision at Network and Distributed System Security Symposium (<strong>NDSS</strong>), 2027.</em>
   </li>
   <li>
-    <span class="pub-badge pub-badge--sub">arXiv '26</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
+    <span class="pub-badge pub-badge--sub">ICLR '27 (Under Review)</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">arXiv</a>]<br />
     Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
-    <em>arXiv:2606.14295; ICLR (under review)</em>
-  </li>
-  <li>
-    <span class="pub-badge pub-badge--sub">Under Review</span> <strong>PoCForge: An LLM-Assisted Text-to-PoC Generation Framework for N-Day Vulnerabilities.</strong><br />
-    Mingda Guo, Lei Zhang, Shuang Liao, <strong>Bofei Chen</strong>, et al.<br />
-    <em>IEEE TIFS (under review)</em>
+    <em>arXiv:2606.14295; under review at International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</em>
   </li>
 </ol>
 
