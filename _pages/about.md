@@ -13,7 +13,7 @@ I am a Ph.D. candidate in the College of Computer Science and Artificial Intelli
 
 I am a computer security researcher with a focus on **software and systems security**. I develop techniques that combine program analysis with large language models (LLMs) to automatically discover vulnerabilities in complex software systems and verify their exploitability, and I study how to learn from developers' security patches to infer reusable security specifications and port repairs across versions. Across widely deployed open-source infrastructure and commercial software, my research has uncovered **200+ confirmed zero-day vulnerabilities** and **80+ CVEs**. Looking ahead, I am also interested in **self-evolving vulnerability governance** for continuously evolving software and the **security of AI agent systems** across planning, tool invocation, and execution boundaries.
 
-📢 **I am on the 2026–2027 academic job market.** Please feel free to reach out at [bfchen22@m.fudan.edu.cn](mailto:bfchen22@m.fudan.edu.cn).
+📢 **I am on the 2026–2027 academic job market.**
 
 ## 🔥 News {#news}
 
