@@ -49,7 +49,7 @@ I am a computer security researcher with a focus on **software and systems secur
   </li>
   <li>
     <span class="pub-badge">ICLR '27</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
-    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
+    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, Jie Zhang, Zheng Lou, Bocheng Xiang, Qiyi Zhang, Xudong Pan, Geng Hong, Yuan Zhang, Min Yang.<br />
     To appear in <em>Proceedings of the International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.
   </li>
   <li>
