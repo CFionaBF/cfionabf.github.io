@@ -16,6 +16,7 @@ I am a computer security researcher with a focus on **software and systems secur
 ## 🔥 News {#news}
 
 <ul class="news-list">
+  <li><span class="news-date">[2026]</span> Our paper on benchmarking frontier AI systems in realistic cyber ranges was accepted to <strong>ICLR 2027</strong>.</li>
   <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection was accepted to <strong>IEEE S&amp;P 2027</strong>.</li>
   <li><span class="news-date">[2026]</span> Our paper on Java API security rule extraction was accepted to <strong>USENIX Security 2026</strong>.</li>
   <li><span class="news-date">[2025]</span> Our <strong>Black Hat Asia 2025</strong> briefing was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>.</li>
@@ -68,6 +69,11 @@ I am a computer security researcher with a focus on **software and systems secur
     In <em>Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering</em> (<strong>ASE</strong>), 2025.
   </li>
   <li>
+    <span class="pub-badge">ICLR '27</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
+    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
+    To appear in <em>Proceedings of the International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.
+  </li>
+  <li>
     <span class="pub-badge">IEEE/ACM ASE '25</span> <strong>Exploring Static Taint Analysis in LLMs: A Dynamic Benchmarking Framework for Measurement and Enhancement.</strong> [<a href="https://yuanxzhang.github.io/paper/LLMTaint-ase25.pdf">Paper</a>]<br />
     Haoran Zhao, Lei Zhang, Keke Lian, Fute Sun, <strong>Bofei Chen</strong>, Yongheng Liu, Zhiyu Wu, Yuan Zhang, Min Yang.<br />
     In <em>Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering</em> (<strong>ASE</strong>), 2025.
@@ -76,16 +82,11 @@ I am a computer security researcher with a focus on **software and systems secur
 
 <h3 class="pub-group-title" id="preprints-and-submissions">Preprints &amp; Manuscripts Under Review</h3>
 
-<ol class="pub-list" start="7">
+<ol class="pub-list" start="8">
   <li>
     <span class="pub-badge pub-badge--sub">NDSS '27 (Minor Revision)</span> <strong>FCRAWL: Frontend-Logic-Guided Exploration of Client-Side-Rendered Web Applications.</strong><br />
     Ziao Li, Jiarun Dai, Yuhan Chen, Zining Li, Youkun Shi, <strong>Bofei Chen</strong>, et al.<br />
     <em>Under minor revision at Network and Distributed System Security Symposium (<strong>NDSS</strong>), 2027.</em>
-  </li>
-  <li>
-    <span class="pub-badge pub-badge--sub">ICLR '27 (Under Review)</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">arXiv</a>]<br />
-    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
-    <em>arXiv:2606.14295; under review at International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</em>
   </li>
 </ol>
 
