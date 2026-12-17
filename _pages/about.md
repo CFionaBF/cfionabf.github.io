@@ -16,11 +16,11 @@ I am a computer security researcher with a focus on **software and systems secur
 ## 🔥 News {#news}
 
 <ul class="news-list">
-  <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection (<strong>OmniSpecter</strong>) was accepted to <strong>IEEE S&amp;P 2027</strong> <em>(acceptance rate: 15.8%)</em>.</li>
-  <li><span class="news-date">[2026]</span> Our paper on patch-guided Java API security rule extraction (<strong>VulGenie</strong>) was accepted to <strong>USENIX Security 2026</strong> <em>(software security track: 10.9%)</em>.</li>
-  <li><span class="news-date">[2025]</span> <strong>JDD</strong> was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>, following its top-scoring briefing at <strong>Black Hat Asia 2025</strong>.</li>
-  <li><span class="news-date">[2025]</span> Two papers (<strong>LLMPort</strong> and <strong>LLMCapLens</strong>) were accepted to <strong>IEEE/ACM ASE 2025</strong>.</li>
-  <li><span class="news-date">[2024]</span> Our paper on Java deserialization gadget-chain detection (<strong>JDD</strong>) was accepted to <strong>IEEE S&amp;P 2024</strong> <em>(acceptance rate: 14.9%)</em>.</li>
+  <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection was accepted to <strong>IEEE S&amp;P 2027</strong>.</li>
+  <li><span class="news-date">[2026]</span> Our paper on Java API security rule extraction was accepted to <strong>USENIX Security 2026</strong>.</li>
+  <li><span class="news-date">[2025]</span> Our <strong>Black Hat Asia 2025</strong> briefing was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>.</li>
+  <li><span class="news-date">[2025]</span> Two papers were accepted to <strong>IEEE/ACM ASE 2025</strong>.</li>
+  <li><span class="news-date">[2024]</span> Our paper on Java deserialization gadget-chain detection was accepted to <strong>IEEE S&amp;P 2024</strong>.</li>
 </ul>
 
 ## 🎓 Education {#education}
