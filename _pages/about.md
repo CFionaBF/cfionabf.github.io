@@ -48,6 +48,11 @@ I am a computer security researcher with a focus on **software and systems secur
     To appear in <em>Proceedings of the IEEE Symposium on Security and Privacy</em> (<strong>IEEE S&amp;P</strong>), 2027. <em>(Acceptance rate: 15.8%)</em>
   </li>
   <li>
+    <span class="pub-badge">ICLR '27</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
+    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
+    To appear in <em>Proceedings of the International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.
+  </li>
+  <li>
     <span class="pub-badge">USENIX Security '26</span> <strong>Patch-Guided Vulnerability Detection: Extracting Java API Security Rules via Attack-Defense Cross-Analysis.</strong><br />
     <strong>Bofei Chen</strong>, Shuang Liao, Lei Zhang, Chibin Zhang, Mathias Payer, Yuan Zhang.<br />
     In <em>Proceedings of the 35th USENIX Security Symposium</em> (<strong>USENIX Security</strong>), 2026. <em>(Acceptance rate: 14.0%; <a href="https://docs.google.com/document/d/e/2PACX-1vSnHpeTFReelMZ124SzmgObXrHDN_B-UgxhOaE2RKfnfHn_qWuobI7kPg4TKBMhhZy_qxYtggCo7vjK/pub#h.8ikyncjiiqxm">software security track</a>: 10.9%)</em>
@@ -66,11 +71,6 @@ I am a computer security researcher with a focus on **software and systems secur
     <span class="pub-badge">IEEE/ACM ASE '25</span> <strong>LLMPort: Cross-file Patch Porting via Task Decomposition and Self-correction.</strong> [<a href="https://yuanxzhang.github.io/paper/LLMPort-ase25.pdf">Paper</a>]<br />
     <strong>Bofei Chen</strong>, Lei Zhang, Peng Deng, Nan Wang, Haoyu Xu, Mingda Guo, Yuan Zhang, Min Yang.<br />
     In <em>Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering</em> (<strong>ASE</strong>), 2025.
-  </li>
-  <li>
-    <span class="pub-badge">ICLR '27</span> <strong>AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges.</strong> [<a href="https://arxiv.org/pdf/2606.14295">Paper</a>]<br />
-    Fengyu Liu, Jiarun Dai, Yihe Fan, Wuyuao Mai, Ziao Li, <strong>Bofei Chen</strong>, et al.<br />
-    To appear in <em>Proceedings of the International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.
   </li>
   <li>
     <span class="pub-badge">IEEE/ACM ASE '25</span> <strong>Exploring Static Taint Analysis in LLMs: A Dynamic Benchmarking Framework for Measurement and Enhancement.</strong> [<a href="https://yuanxzhang.github.io/paper/LLMTaint-ase25.pdf">Paper</a>]<br />
