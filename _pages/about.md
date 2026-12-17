@@ -16,7 +16,6 @@ I am a computer security researcher with a focus on **software and systems secur
 ## 🔥 News {#news}
 
 <ul class="news-list">
-  <li><span class="news-date">[2026]</span> Our paper on benchmarking frontier AI systems in realistic cyber ranges was accepted to <strong>ICLR 2027</strong>.</li>
   <li><span class="news-date">[2026]</span> Our paper on third-party (de)serialization gadget-chain detection was accepted to <strong>IEEE S&amp;P 2027</strong>.</li>
   <li><span class="news-date">[2026]</span> Our paper on Java API security rule extraction was accepted to <strong>USENIX Security 2026</strong>.</li>
   <li><span class="news-date">[2025]</span> Our <strong>Black Hat Asia 2025</strong> briefing was officially selected as a <strong>CFP reference exemplar for Black Hat 2026</strong>.</li>
